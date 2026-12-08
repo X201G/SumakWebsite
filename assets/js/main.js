@@ -30,6 +30,10 @@ const foundingDate = new Date(1999, 2, 19, 0, 0, 0);
 // Month starts at 0: January = 0, June = 5
 
 function updateCompanyYears() {
+    const yearsElement = document.getElementById("company-years");
+
+    if (!yearsElement) return;
+
     const today = new Date();
 
     let years = today.getFullYear() - foundingDate.getFullYear();
@@ -41,7 +45,7 @@ function updateCompanyYears() {
         years--;
     }
 
-    document.getElementById("company-years").textContent = years;
+    yearsElement.textContent = years;
 }
 
 // Update immediately
