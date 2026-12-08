@@ -8,6 +8,7 @@ A responsive, static, multi-page company profile website built with plain HTML, 
 - `business.html` — Business overview and reserved company-profile document area
 - `capabilities.html` — Capabilities and strengths
 - `contact.html` — Contact details
+- `emailredirect.html` — Blank page that opens an email to the configured contact address
 
 ## Preview locally
 Open `index.html` in a browser. For a more reliable local preview, run a simple static server from this folder:
