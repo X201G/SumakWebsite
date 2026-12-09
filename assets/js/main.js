@@ -62,7 +62,7 @@ const SITE_INFO = {
     email: "yash@sumak.co.in",
     phone: "+917875040069",
     companyName: "Sumak Traders LLP",
-    address: "J-540/136, Near Anucool Chowk, MIDC Bhosari, Pune - 411026"s
+    address: "J-540/136, Near Anucool Chowk, MIDC Bhosari, Pune - 411026"
 };
 
 // ==========================================
