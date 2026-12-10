@@ -64,10 +64,9 @@ const SITE_INFO = {
     companyName: "Sumak Traders LLP",
     address: "J-540/136, Near Anucool Chowk, MIDC Bhosari, Pune - 411026",
     googleMapsLink: "https://maps.app.goo.gl/s39tz1xu8pAgpXx4A",
-    vision: "ACHIEVING THE POSITION OF A LEADING TECHNO-COMMERCIAL SOLUTION PROVIDER IN ABRASIVES FOCUSING ON NON-WOVEN, COATED AND SUPER ABRASIVES &amp; RENOWONED SUPPLIER FOR CUTTING TOOLS AND AEROSOL LUBRCATION WITH OVERALL GROWTH OF EMPLOYEE.",
-    mission: "WE AT SUMAK, PROVIDING TECHNO COMMERCIAL SOLUTIONS IN ABRASIVES, AEROSOLS AND CUTTING TOOLS TO VARIOUS INDUSTRIES BY UNDERSTANDING THEIR APPLICATION IN FOUNDRY, FORGING, PHARMA; AUTO ANCILLARY BY STRONG TECHNICAL DISTRIBUTION NETWORK."
-};
-
+    mission: "We at Sumak, Provide Techno Commercial Solutions in Abrasives, Aerosols and Cutting Tools to various industries by understanding their application in Foundry, Forging, Pharma; Auto Ancillary by strong technical distribution network.",
+    vision: "Achieving the position of a leading Techno-Commercial solution provider in Abrasives focusing on Non-Woven, Coated and Super Abrasives; Renowned Supplier for Cutting Tools and Aerosol Lubrication with overall growth of Employee.",
+  };
 // ==========================================
 // APPLY CENTRAL WEBSITE INFORMATION
 // ==========================================
